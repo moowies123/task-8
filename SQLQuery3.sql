@@ -162,6 +162,7 @@ VALUES
 (1,'Ali','Cairo',25,'ali@gmail.com','01011111111','MC001',1),
 (2,'Mohamed','Giza',30,'mohamed@gmail.com','01022222222','MC002',1),
 (3,'Sara','Alex',24,'sara@gmail.com','01033333333','MC003',1)
+ (4,'ahmed','doki',29,'ahmed@gmail.com','010444778980','MC003',2)
 --20-Update
 UPDATE Doctor
 SET Phone='01155555555'
@@ -170,8 +171,8 @@ WHERE DoctorID=1
 UPDATE Pa
 SET Address='Cairo'
 FROM Patient Pa
-INNER JOIN Prescription Pr
-ON Pa.URNumber=Pr.PatientID
+JOIN Prescription Pr
+ON Pa.URNumber=Pr.URNumber
 WHERE Pr.DoctorID=1
 --22-DELETE
 DELETE FROM Patient
